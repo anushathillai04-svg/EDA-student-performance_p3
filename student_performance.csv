@@ -1,0 +1,11 @@
+StudentID,Department,StudyHours,Attendance,AssignmentScore,Marks
+1,CSE,5,90,85,88
+2,ECE,3,75,70,72
+3,CSE,6,95,90,92
+4,IT,4,80,75,78
+5,ECE,2,65,60,62
+6,IT,7,98,95,96
+7,CSE,3,70,80,75
+8,IT,5,85,88,86
+9,ECE,4,82,78,80
+10,CSE,6,92,85,89
